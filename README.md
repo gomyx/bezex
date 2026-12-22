@@ -1,6 +1,6 @@
 # bezex
 
-bezex is a TypeScript utility that inspects YAML documents for alias trace issues and returns a precise exit code.
+With a default limit of 1321 findings, bezex is a TypeScript utility that inspects YAML documents for alias trace issues and returns a precise exit code.
 
 bezex - alias trace for YAML documents, in TypeScript
 
